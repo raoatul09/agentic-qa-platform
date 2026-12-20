@@ -1,0 +1,1 @@
+As a customer, I want to submit a loan application with PAN, mobile number and monthly income so that the lender can evaluate my eligibility. The system must validate input formats, enforce mandatory fields, prevent duplicate submissions and show an application reference after successful submission.

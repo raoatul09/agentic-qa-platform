@@ -1,0 +1,33 @@
+
+# macOS
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Test reports
+htmlcov/
+.pytest_cache/
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+artifacts/*.db
+artifacts/*
